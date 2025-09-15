@@ -5,15 +5,9 @@
 This project is a React + Tailwind CSS web app that displays live foreign exchange rates in a table, along with modified values, and highlights specific data based on custom conditions. It renders a table with the below description:
 
 1. **Fetch Forex Data**
-   - Makes a `GET` request to the [Fixer API](https://apilayer.com/marketplace/fixer-api) using the endpoint:
-     ```
-     https://api.apilayer.com/fixer/latest
-     ```
-   - Includes the required API key in the request header:
-     ```
-     apikey: 9sOx2d1gWYZrKY0uD4hCbOMIQzLcL4KQ
-     ```
-   - Stores the fetched exchange rates in a variable.
+   - Makes a `GET` request to the [Fixer API](https://apilayer.com/marketplace/fixer-api)
+   - Includes the required API key in the request header
+   - Stores the fetched exchange rates in a variable
 
 2. **Create Modified Rates**
    - Generates a new variable where `10.0002` is added to each currency value from the original data.

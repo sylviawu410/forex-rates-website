@@ -8,7 +8,7 @@ function App() {
     const fetchData = async () => {
       try {
         const headers = {
-          'apikey': '9sOx2d1gWYZrKY0uD4hCbOMIQzLcL4KQ'
+          'apikey': 'sBIImX1LBhpCyCidfZbunZmdM97Wbmsl'
         };
 
         const response = await fetch("https://api.apilayer.com/fixer/latest",
